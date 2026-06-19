@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f5f5f5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvSessionInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Session: "
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:gravity="center"
+            android:padding="15dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="5dp"/>
+
+        <TextView
+            android:id="@+id/tvUser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="User: "
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:gravity="center"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SELLERS MANAGEMENT"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnCreateSeller"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. CREATE SELLER"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnRemoveSeller"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. REMOVE / DISABLE SELLER"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnSellersList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. SELLERS LIST"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DAILY OPERATIONS"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnDailyEntry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. DAILY ENTRY"
+            android:backgroundTint="#2196F3"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnCashPayment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. CASH PAYMENT (You Pay)"
+            android:backgroundTint="#2196F3"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnCashReceived"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. CASH RECEIVED (From Seller)"
+            android:backgroundTint="#2196F3"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnEditing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. EDITING &amp; CORRECTION"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REPORTS &amp; HISTORY"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnOldSellers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8. OLD SELLERS"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnMonthlyReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="9. MONTHLY REPORT"
+            android:backgroundTint="#FF9800"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACKUP &amp; SETTINGS"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnBackup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACKUP DATABASE"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btnRestore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RESTORE DATABASE"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnEndSession"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="END SESSION &amp; GENERATE SUMMARY"
+            android:backgroundTint="#D32F2F"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>
